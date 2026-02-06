@@ -1,0 +1,27 @@
+--- a/SleepCoach/src/screens/profile/SettingsScreen.tsx
++++ b/SleepCoach/src/screens/profile/SettingsScreen.tsx
+@@ -350,6 +350,18 @@
+             </TouchableOpacity>
+           </View>
+ 
++          {/* Test Section */}
++          <View style={styles.section}>
++            <Text style={styles.sectionTitle}>Testing</Text>
++            <Text style={styles.sectionDescription}>
++              Test animations and features
++            </Text>
++            
++            <TouchableOpacity
++              style={styles.actionButton}
++              onPress={() => navigation.navigate('AnimationTest' as never)}
++            >
++              <Ionicons name="play-circle" size={20} color={colors.primary} />
++              <Text style={styles.actionButtonText}>
++                Test Animations (Ticket #005)
++              </Text>
++            </TouchableOpacity>
++          </View>
++
+         </ScrollView>
+       </SafeAreaView>
+     );
